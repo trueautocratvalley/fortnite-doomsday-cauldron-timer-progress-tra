@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trueautocratvalley.github.io/fortnite-doomsday-cauldron-timer-progress-tra/sitemap.xml
